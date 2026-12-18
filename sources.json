@@ -1,13 +1,47 @@
 {
   "keywords": [
-    "भर्ती", "विज्ञापन", "सूचना", "अधिसूचना", "परिणाम", "प्रवेश पत्र", "उत्तर कुंजी", "रिक्त",
-    "recruitment", "advertisement", "advt", "notice", "notification", "admit card", "result",
-    "answer key", "vacancy", "city slip", "exam date", "time table", "scholarship"
+    "भर्ती",
+    "विज्ञापन",
+    "सूचना",
+    "अधिसूचना",
+    "परिणाम",
+    "प्रवेश पत्र",
+    "उत्तर कुंजी",
+    "रिक्त",
+    "recruitment",
+    "advertisement",
+    "advt",
+    "notice",
+    "notification",
+    "admit card",
+    "result",
+    "answer key",
+    "vacancy",
+    "city slip",
+    "exam date",
+    "time table",
+    "scholarship"
   ],
   "sources": [
-    {"name": "UPPRPB (UP Police)", "url": "https://uppbpb.gov.in/"},
-    {"name": "UPPSC", "url": "https://uppsc.up.nic.in/"},
-    {"name": "UP Board (UPMSP)", "url": "https://upmsp.edu.in/"},
-    {"name": "JEECUP", "url": "https://jeecup.admissions.nic.in/"}
+    {
+      "name": "UPPRPB (UP Police)",
+      "url": "https://uppbpb.gov.in/"
+    },
+    {
+      "name": "UPPSC",
+      "url": "https://uppsc.up.nic.in/"
+    },
+    {
+      "name": "UP Board (UPMSP)",
+      "url": "https://upmsp.edu.in/"
+    },
+    {
+      "name": "JEECUP",
+      "url": "https://jeecup.admissions.nic.in/"
+    },
+    {
+      "name": "UPESSC",
+      "url": "https://upessc.up.gov.in/"
+    }
   ]
 }
