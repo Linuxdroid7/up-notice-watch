@@ -86,6 +86,10 @@ def main():
     sess = requests.Session()
     sess.headers["User-Agent"] = UA
 
+    if os.environ.get("TEST_PING") == "1":
+        ok = send(token, chat_id, f"✅ UP notice watcher test ({now}). Telegram works.")
+        print("test ping sent" if ok else "test ping FAILED")
+
     for src in cfg.get("sources", []):
         name, url = src["name"], src["url"]
         st = state.setdefault(url, {"seen": {}, "fails": 0, "alerted": False})
