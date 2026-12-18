@@ -89,6 +89,16 @@ def main():
     if os.environ.get("TEST_PING") == "1":
         ok = send(token, chat_id, f"✅ UP notice watcher test ({now}). Telegram works.")
         print("test ping sent" if ok else "test ping FAILED")
+        probe = []
+        for u in ("https://upsssc.gov.in/", "https://upessc.up.nic.in/"):
+            for ver in (True, False):
+                try:
+                    rr = sess.get(u, timeout=25, verify=ver)
+                    probe.append(f"{u} verify={ver}: HTTP {rr.status_code}, {len(rr.text)} bytes")
+                    break
+                except Exception as e:  # noqa: BLE001
+                    probe.append(f"{u} verify={ver}: {type(e).__name__}: {str(e)[:120]}")
+        send(token, chat_id, "Probe:\n" + html.escape("\n".join(probe)))
 
     for src in cfg.get("sources", []):
         name, url = src["name"], src["url"]
