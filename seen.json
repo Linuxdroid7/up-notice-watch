@@ -6,6 +6,11 @@
    "ae71f79ea6263a90": 1797593677
   }
  },
+ "https://upessc.up.gov.in/": {
+  "alerted": false,
+  "fails": 1,
+  "seen": {}
+ },
  "https://upessc.up.nic.in/": {
   "alerted": false,
   "fails": 1,
