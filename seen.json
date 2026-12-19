@@ -8,7 +8,7 @@
  },
  "https://upessc.up.gov.in/": {
   "alerted": false,
-  "fails": 6,
+  "fails": 7,
   "seen": {}
  },
  "https://upessc.up.nic.in/": {
@@ -18,7 +18,7 @@
  },
  "https://upmsp.edu.in/": {
   "alerted": false,
-  "fails": 3,
+  "fails": 4,
   "seen": {
    "06970183b4306a0d": 1797593674,
    "0d10cd76000680d8": 1797593674,
