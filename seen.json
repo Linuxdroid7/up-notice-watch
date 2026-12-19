@@ -8,7 +8,7 @@
  },
  "https://upessc.up.gov.in/": {
   "alerted": false,
-  "fails": 2,
+  "fails": 3,
   "seen": {}
  },
  "https://upessc.up.nic.in/": {
